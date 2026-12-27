@@ -1,0 +1,166 @@
+{
+  "foreground": "#102D26",
+  "normalBackground": "#D7B783",
+  "hoverBackground": "#E7CEA8",
+  "pressedBackground": "#D1AF7C",
+  "before": [
+    {
+      "width": 390,
+      "state": "normal",
+      "background": "rgb(181, 139, 85)",
+      "color": "rgb(16, 45, 38)",
+      "iconColor": "rgb(181, 139, 85)",
+      "weight": "500",
+      "focus": false,
+      "outline": "rgb(16, 45, 38)"
+    },
+    {
+      "width": 390,
+      "state": "hover",
+      "background": "rgb(211, 177, 132)",
+      "color": "rgb(211, 177, 132)",
+      "iconColor": "rgb(181, 139, 85)",
+      "weight": "500",
+      "focus": false,
+      "outline": "rgb(211, 177, 132)"
+    },
+    {
+      "width": 390,
+      "state": "focus",
+      "background": "rgb(181, 139, 85)",
+      "color": "rgb(16, 45, 38)",
+      "iconColor": "rgb(181, 139, 85)",
+      "weight": "500",
+      "focus": true,
+      "outline": "rgb(211, 177, 132)"
+    },
+    {
+      "width": 1440,
+      "state": "normal",
+      "background": "rgb(181, 139, 85)",
+      "color": "rgb(16, 45, 38)",
+      "iconColor": "rgb(181, 139, 85)",
+      "weight": "500",
+      "focus": false,
+      "outline": "rgb(16, 45, 38)"
+    },
+    {
+      "width": 1440,
+      "state": "hover",
+      "background": "rgb(211, 177, 132)",
+      "color": "rgb(211, 177, 132)",
+      "iconColor": "rgb(181, 139, 85)",
+      "weight": "500",
+      "focus": false,
+      "outline": "rgb(211, 177, 132)"
+    },
+    {
+      "width": 1440,
+      "state": "focus",
+      "background": "rgb(181, 139, 85)",
+      "color": "rgb(16, 45, 38)",
+      "iconColor": "rgb(181, 139, 85)",
+      "weight": "500",
+      "focus": true,
+      "outline": "rgb(211, 177, 132)"
+    }
+  ],
+  "after": [
+    {
+      "background": "rgb(215, 183, 131)",
+      "color": "rgb(16, 45, 38)",
+      "iconColor": "rgb(16, 45, 38)",
+      "weight": "600",
+      "focus": false,
+      "outline": "rgb(16, 45, 38)",
+      "width": 390,
+      "state": "normal",
+      "textContrast": 7.711,
+      "iconContrast": 7.711
+    },
+    {
+      "background": "rgb(231, 206, 168)",
+      "color": "rgb(16, 45, 38)",
+      "iconColor": "rgb(16, 45, 38)",
+      "weight": "600",
+      "focus": false,
+      "outline": "rgb(16, 45, 38)",
+      "width": 390,
+      "state": "hover",
+      "textContrast": 9.676,
+      "iconContrast": 9.676
+    },
+    {
+      "background": "rgb(215, 183, 131)",
+      "color": "rgb(16, 45, 38)",
+      "iconColor": "rgb(16, 45, 38)",
+      "weight": "600",
+      "focus": true,
+      "outline": "rgb(231, 206, 168)",
+      "width": 390,
+      "state": "focus",
+      "textContrast": 7.711,
+      "iconContrast": 7.711
+    },
+    {
+      "background": "rgb(209, 175, 124)",
+      "color": "rgb(16, 45, 38)",
+      "iconColor": "rgb(16, 45, 38)",
+      "weight": "600",
+      "focus": false,
+      "outline": "rgb(16, 45, 38)",
+      "width": 390,
+      "state": "pressed",
+      "textContrast": 7.11,
+      "iconContrast": 7.11
+    },
+    {
+      "background": "rgb(215, 183, 131)",
+      "color": "rgb(16, 45, 38)",
+      "iconColor": "rgb(16, 45, 38)",
+      "weight": "600",
+      "focus": false,
+      "outline": "rgb(16, 45, 38)",
+      "width": 1440,
+      "state": "normal",
+      "textContrast": 7.711,
+      "iconContrast": 7.711
+    },
+    {
+      "background": "rgb(231, 206, 168)",
+      "color": "rgb(16, 45, 38)",
+      "iconColor": "rgb(16, 45, 38)",
+      "weight": "600",
+      "focus": false,
+      "outline": "rgb(16, 45, 38)",
+      "width": 1440,
+      "state": "hover",
+      "textContrast": 9.676,
+      "iconContrast": 9.676
+    },
+    {
+      "background": "rgb(215, 183, 131)",
+      "color": "rgb(16, 45, 38)",
+      "iconColor": "rgb(16, 45, 38)",
+      "weight": "600",
+      "focus": true,
+      "outline": "rgb(231, 206, 168)",
+      "width": 1440,
+      "state": "focus",
+      "textContrast": 7.711,
+      "iconContrast": 7.711
+    },
+    {
+      "background": "rgb(209, 175, 124)",
+      "color": "rgb(16, 45, 38)",
+      "iconColor": "rgb(16, 45, 38)",
+      "weight": "600",
+      "focus": false,
+      "outline": "rgb(16, 45, 38)",
+      "width": 1440,
+      "state": "pressed",
+      "textContrast": 7.11,
+      "iconContrast": 7.11
+    }
+  ]
+}

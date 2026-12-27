@@ -1,0 +1,55 @@
+{
+  "viewportHeight": 900,
+  "language": "tr",
+  "reducedMotion": "reduce",
+  "measurements": [
+    {
+      "width": 390,
+      "pageHeightBefore": 9068,
+      "pageHeightAfter": 8583,
+      "heightSaved": 485,
+      "roomCalloutHeightBefore": 345.546875,
+      "roomCalloutHeightAfter": 183.265625,
+      "guideColumnsBefore": {
+        "stories": 411.03125,
+        "sidebar": 606.65625
+      },
+      "guideColumnsAfter": {
+        "stories": 560.765625,
+        "sidebar": 586.65625
+      }
+    },
+    {
+      "width": 768,
+      "pageHeightBefore": 7138,
+      "pageHeightAfter": 5785,
+      "heightSaved": 1353,
+      "roomCalloutHeightBefore": 514.40625,
+      "roomCalloutHeightAfter": 100.421875,
+      "guideColumnsBefore": {
+        "stories": 642.90625,
+        "sidebar": 614.65625
+      },
+      "guideColumnsAfter": {
+        "stories": 586,
+        "sidebar": 586.65625
+      }
+    },
+    {
+      "width": 1440,
+      "pageHeightBefore": 6872,
+      "pageHeightAfter": 5699,
+      "heightSaved": 1173,
+      "roomCalloutHeightBefore": 369.546875,
+      "roomCalloutHeightAfter": 100.421875,
+      "guideColumnsBefore": {
+        "stories": 384,
+        "sidebar": 614.65625
+      },
+      "guideColumnsAfter": {
+        "stories": 586,
+        "sidebar": 586.65625
+      }
+    }
+  ]
+}

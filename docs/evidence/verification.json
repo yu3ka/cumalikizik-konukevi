@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-21",
+  "browser": "159.0.8154.108",
+  "functional_tests": {
+    "command": "python3 -m unittest discover -s tests -v",
+    "passed": 15
+  },
+  "responsive_widths": [
+    320,
+    360,
+    390,
+    639,
+    640,
+    767,
+    768,
+    899,
+    900,
+    999,
+    1000,
+    1024,
+    1100,
+    1101,
+    1280,
+    1440,
+    1920
+  ],
+  "languages": [
+    "tr",
+    "en"
+  ],
+  "text_resize_percent": 200,
+  "text_resize_widths": [
+    320,
+    390,
+    768,
+    1440
+  ],
+  "axe": [
+    {
+      "language": "tr",
+      "width": 390,
+      "version": "4.14.0",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 44
+        }
+      ],
+      "passes": 49
+    },
+    {
+      "language": "tr",
+      "width": 1440,
+      "version": "4.14.0",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 51
+        }
+      ],
+      "passes": 51
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "version": "4.14.0",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 44
+        }
+      ],
+      "passes": 49
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "version": "4.14.0",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 51
+        }
+      ],
+      "passes": 51
+    }
+  ],
+  "figma": {
+    "fileKey": "R2p1au40ZMGbA8jGP9JlyD",
+    "desktopNode": "3:2",
+    "mobileNode": "3:1093",
+    "localComponents": 7,
+    "editableTextNodes": {
+      "desktop": 141,
+      "mobile": 133
+    },
+    "vectorNodes": {
+      "desktop": 316,
+      "mobile": 316
+    },
+    "fullUIRaster": false,
+    "fonts": [
+      "DM Sans",
+      "Playfair Display"
+    ],
+    "webLayoutRevisionSynced": false
+  },
+  "axe_tags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa",
+    "best-practice"
+  ],
+  "axe_motion": "reduce",
+  "motion_regression": "Flame transform and moon transform/glow compared directly with original at deterministic animation phases",
+  "layout_comparison": "layout-comparison.json",
+  "button_contrast": "button-contrast.json",
+  "section_navigation": {
+    "hash_in_address_bar": false,
+    "preserves_query_parameters": true,
+    "internal_click_adds_history_entry": false,
+    "incoming_fragment_target_preserved": true,
+    "keyboard_focus_preserved": true
+  }
+}
