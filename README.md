@@ -2,6 +2,8 @@
 
 Bursa Cumalıkızık'ta, 700 yıllık Osmanlı köyünde restore edilmiş beş odalı butik konukevi için hazırlanmış Türkçe/İngilizce ana sayfa. Bu bir **grup projesidir**.
 
+**Canlı site:** [cumalikizikkonukevi.asyaglryzz.com.tr](https://cumalikizikkonukevi.asyaglryzz.com.tr)
+
 Konukevinin sahipleri Fatma ve Osman Erdem'dir. Misafirlerin yarısından fazlası yabancı turist olduğu için tasarımda az yazı, çok görsel ve simge kullanıldı. Simgelerin yanında her zaman metin etiketi vardır ve sayfa Türkçe ile İngilizce okunabilir.
 
 ## Figma ve inceleme
